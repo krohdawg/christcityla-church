@@ -657,6 +657,7 @@ p,li,blockquote{text-wrap:pretty}
 .intro{max-width:980px;margin:0 auto;text-align:center;font-size:clamp(22px,2.2vw,32px);line-height:1.3;font-weight:700;letter-spacing:-.015em;text-wrap:balance}
 .now h2{margin-top:clamp(56px,6vw,90px)}
 .evs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);margin-top:clamp(28px,3vw,44px)}
+.evs>.ev:only-child{grid-column:1/-1;width:100%;max-width:640px;margin-inline:auto}
 .ev{border-top:2px solid #000;padding-top:18px;display:flex;flex-direction:column}
 .ev .when{font-weight:800;font-size:15px;letter-spacing:.08em;color:#36557F}
 .ev h3{margin-top:10px;font-size:clamp(24px,2.2vw,32px);line-height:1.1;font-weight:800;letter-spacing:-.01em}
