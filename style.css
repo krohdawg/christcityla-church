@@ -514,7 +514,7 @@ p,li,blockquote{text-wrap:pretty}
 }
 
 /* v15 HOUSE CHURCHES DARK (matches hero and footer) */
-.hbg{background:#8e8e8e url(img/bg-houses-city-03.jpg) center/cover no-repeat;background-blend-mode:multiply;color:#fff}
+.hbg{background:#8e8e8e url(img/bg-houses-city-03-w2048.webp) center/cover no-repeat;background-blend-mode:multiply;color:#fff}
 .hbg .lochead,.hbg .cards{background:none}
 .hbg h2,.hbg h3,.hbg p,.hbg span{color:#fff}
 .hbg .steps li{border-top-color:#fff}
@@ -728,3 +728,12 @@ button,[role="button"],summary{-webkit-user-select:none;user-select:none;-webkit
 
 /* 2026-11-23: phone numbers never split across two lines */
 a[href^="sms:"]{white-space:nowrap}
+
+/* 2026-12-26: the where and when line under the intro, and the common questions on Home (same type sizes as .now and .ev) */
+.where1{max-width:760px;margin:clamp(18px,2vw,26px) auto 0;text-align:center;font-size:18px;line-height:1.45;text-wrap:balance}
+.qa{background:#fff;padding:0 0 clamp(64px,8vw,120px)}
+.qs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,3.4vw,48px) clamp(24px,4vw,56px);margin-top:clamp(28px,3vw,44px)}
+.qs>div{border-top:2px solid #000;padding-top:18px}
+.qs h3{font-size:clamp(20px,1.7vw,24px);line-height:1.2;font-weight:800;letter-spacing:-.01em}
+.qs p{margin-top:12px;font-size:18px;line-height:1.45}
+@media (max-width:767px){.where1,.qs p{font-size:16px}.qs{grid-template-columns:1fr}.qa{padding-top:8px}}
